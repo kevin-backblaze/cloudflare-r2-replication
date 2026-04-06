@@ -1,0 +1,14 @@
+name = "b2-cross-region-copy"
+main = "src/index.ts"
+compatibility_date = "2026-04-06"
+workers_dev = true
+
+[vars]
+LOG_LEVEL = "info"
+SRC_REGION = "us-east-005"
+SRC_BUCKET = "your-source-bucket"
+DST_REGION = "us-west-004"
+DST_BUCKET = "your-destination-bucket"
+COPY_PREFIX = ""
+DEST_PREFIX = ""
+SKIP_REPLICA_EVENTS = "true"
